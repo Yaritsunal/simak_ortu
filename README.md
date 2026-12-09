@@ -1,18 +1,16 @@
-# 👋 Hai, saya Muhammad Yaritsunal FIrdaus
+👋 Hai, saya Muhammad Yaritsunal FIrdaus
 
-** Saya seorang mahasiswa semester 3 di kampus Universitas Pendidikan Indonesia
+- 🎓 Mahasiswa semester 3, Pendidikan Ilmu Komputer,Universitas Pendidikan Indonesia
 
 Ini Tugas Besar saya, bertema aplikasi berbasis website buat membantu yang dibutuhkan di prodi saya
----
 
-## 📌 Tentang Saya
+ 📌 Tentang Saya
 
-- 🎓 Pendidikan: [Jurusan, Universitas, Tahun]
-- 💼 Fokus: [misal: Backend Development dengan Laravel]
-- 🌱 Sedang belajar: [teknologi/skill]
-- 🎯 Tujuan: [misal: berkarier sebagai Full-Stack Developer]
+- 🎓 Pendidikan: Jurusan, Universitas, Tahun
+- 🌱 Sedang belajar: teknologi/skill
+- 🎯 Tujuan: berkarier sebagai Full-Stack Developer
 
-## 🛠️ Keahlian
+🛠️ Keahlian
 
 | Kategori | Teknologi |
 |---|---|
@@ -21,21 +19,21 @@ Ini Tugas Besar saya, bertema aplikasi berbasis website buat membantu yang dibut
 | Database | MySQL, [lainnya] |
 | Tools | Git, GitHub, VS Code, [lainnya] |
 
-## 🚀 Tentang Proyek Ini
+🚀 Tentang Proyek Ini
 
 **[Nama Proyek]** adalah [deskripsi singkat: aplikasi apa, untuk siapa, masalah apa yang diselesaikan].
 
-### Fitur Utama
+Fitur Utama
 - [Fitur 1]
 - [Fitur 2]
 - [Fitur 3]
 
-### Teknologi yang Digunakan
+Teknologi yang Digunakan
 - Laravel
 - [Database, misal MySQL]
 - [Frontend, misal Blade / Tailwind / Bootstrap]
 
-### Tampilan Aplikasi
+Tampilan Aplikasi
 <!-- Taruh screenshot di folder docs/ lalu ganti path di bawah -->
 ![Screenshot](docs/screenshot.png)
 
